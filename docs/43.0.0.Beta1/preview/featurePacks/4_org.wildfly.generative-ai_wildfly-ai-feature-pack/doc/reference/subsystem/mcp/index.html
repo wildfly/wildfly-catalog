@@ -1,0 +1,1202 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Management API  Reference for subsystem=mcp</title>
+  <link rel="stylesheet" href="../../../styles.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism.min.css" rel="stylesheet" />
+  <script src="../../../scripts.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-core.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/plugins/autoloader/prism-autoloader.min.js"></script>
+</head>
+<body>
+<div class="container">
+  <header class="card-header">
+<div>
+  <nav aria-label="Breadcrumb" class="breadcrumb">
+    <ol>
+      <li>
+        <a href="../../index.html">root</a>
+      </li>
+      <li>subsystem=mcp</li>
+    </ol>
+  </nav>
+</div>    <h1>Management API Reference for subsystem=mcp</h1>
+    <p>The MCP subsystem</p>
+
+  </header>
+<h2>Provided Capabilities (2)</h2>
+
+<table>
+  <thead>
+  <tr>
+    <th>Name</th>
+    <th>Dynamic</th>
+    <th>Other provider points</th>
+  </tr>
+  </thead>
+  <tbody>
+  <tr>
+    <td><a href="https://github.com/wildfly/wildfly-capabilities/tree/main/org/wildfly/ai/mcp/server/capability.adoc">org.wildfly.ai.mcp.server</a></td>
+    <td>false</td>
+    <td>
+      <p>none</p>
+    </td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/wildfly/wildfly-capabilities/tree/main/org/wildfly/ai/mcp/server/configuration/capability.adoc">org.wildfly.ai.mcp.server.configuration</a></td>
+    <td>false</td>
+    <td>
+      <p>none</p>
+    </td>
+  </tr>
+  </tbody>
+</table>
+<h2>Attributes (11)</h2>
+<ul class="attributes">
+  <li>
+    <span class="toggle-link">
+      <a id="allow-unsigned-request-state" href="#allow-unsigned-request-state" class="">
+         <abbr title="Experimental feature">&#x1F174;</abbr>&nbsp;
+         allow-unsigned-request-state</a> - Accept unsigned requestState.
+    </span>
+    <div class="collapsible">
+
+
+      <table>
+        <tr>
+          <td>Type</td>
+          <td>BOOLEAN</td>
+        </tr>
+        <tr>
+          <td>Default Value</td>
+          <td>false</td>
+        </tr>
+        <tr>
+          <td>Is the attribute nillable?</td>
+          <td>true</td>
+        </tr>
+        <tr>
+          <td>Does the attribute allow expression?</td>
+          <td>true</td>
+        </tr>
+        <tr>
+          <td>Where is the attribute stored?</td>
+          <td>configuration</td>
+        </tr>
+        <tr>
+          <td>Access Type</td>
+          <td>read-write</td>
+        </tr>
+        <tr>
+          <td>Is restarted required?</td>
+          <td>all-services</td>
+        </tr>
+        <tr>
+          <td>Stability Level</td>
+          <td>experimental</td>
+        </tr>
+        <tr>
+          <td class="toggle-link">Raw DMR model</td>
+          <td class="collapsible">
+            <div class="code-block-container">
+                            <pre><code class="language-json">
+{
+    "type" : {
+        "TYPE_MODEL_VALUE" : "BOOLEAN"
+    },
+    "description" : "Accept unsigned requestState.",
+    "expressions-allowed" : true,
+    "required" : false,
+    "nillable" : true,
+    "default" : false,
+    "stability" : "experimental",
+    "access-type" : "read-write",
+    "storage" : "configuration",
+    "restart-required" : "all-services",
+    "capability-reference" : null
+}</code></pre>
+            </div>
+          </td>
+        </tr>
+      </table>
+    </div>
+  </li>
+  <li>
+    <span class="toggle-link">
+      <a id="allowed-origins" href="#allowed-origins" class="">
+         <abbr title="Experimental feature">&#x1F174;</abbr>&nbsp;
+         allowed-origins</a> - List of additional hostnames or origins allowed by DNS rebinding validation. Localhost addresses are always permitted. Use this to allow external hostnames that legitimately reach the server.
+    </span>
+    <div class="collapsible">
+
+
+      <table>
+        <tr>
+          <td>Type</td>
+          <td>LIST</td>
+        </tr>
+        <tr>
+          <td>Is the attribute nillable?</td>
+          <td>true</td>
+        </tr>
+        <tr>
+          <td>Does the attribute allow expression?</td>
+          <td>true</td>
+        </tr>
+        <tr>
+          <td>Where is the attribute stored?</td>
+          <td>configuration</td>
+        </tr>
+        <tr>
+          <td>Access Type</td>
+          <td>read-write</td>
+        </tr>
+        <tr>
+          <td>Is restarted required?</td>
+          <td>all-services</td>
+        </tr>
+        <tr>
+          <td>Stability Level</td>
+          <td>experimental</td>
+        </tr>
+        <tr>
+          <td class="toggle-link">Raw DMR model</td>
+          <td class="collapsible">
+            <div class="code-block-container">
+                            <pre><code class="language-json">
+{
+    "type" : {
+        "TYPE_MODEL_VALUE" : "LIST"
+    },
+    "description" : "List of additional hostnames or origins allowed by DNS rebinding validation. Localhost addresses are always permitted. Use this to allow external hostnames that legitimately reach the server.",
+    "expressions-allowed" : true,
+    "required" : false,
+    "nillable" : true,
+    "min-length" : 0,
+    "max-length" : 2147483647,
+    "stability" : "experimental",
+    "value-type" : {
+        "TYPE_MODEL_VALUE" : "STRING"
+    },
+    "access-type" : "read-write",
+    "storage" : "configuration",
+    "restart-required" : "all-services",
+    "capability-reference" : null
+}</code></pre>
+            </div>
+          </td>
+        </tr>
+      </table>
+    </div>
+  </li>
+  <li>
+    <span class="toggle-link">
+      <a id="cache-scope" href="#cache-scope" class="">
+         <abbr title="Experimental feature">&#x1F174;</abbr>&nbsp;
+         cache-scope</a> - Default cache scope for list and discover responses. Valid values are "public" and "private". Defaults to "public".
+    </span>
+    <div class="collapsible">
+
+
+      <table>
+        <tr>
+          <td>Type</td>
+          <td>STRING</td>
+        </tr>
+        <tr>
+          <td>Default Value</td>
+          <td>public</td>
+        </tr>
+        <tr>
+          <td>Is the attribute nillable?</td>
+          <td>true</td>
+        </tr>
+        <tr>
+          <td>Does the attribute allow expression?</td>
+          <td>true</td>
+        </tr>
+        <tr>
+          <td>Where is the attribute stored?</td>
+          <td>configuration</td>
+        </tr>
+        <tr>
+          <td>Access Type</td>
+          <td>read-write</td>
+        </tr>
+        <tr>
+          <td>Is restarted required?</td>
+          <td>all-services</td>
+        </tr>
+        <tr>
+          <td>Allowed Values</td>
+          <td>
+            private<br />
+            public<br />
+          </td>
+        </tr>
+        <tr>
+          <td>Stability Level</td>
+          <td>experimental</td>
+        </tr>
+        <tr>
+          <td class="toggle-link">Raw DMR model</td>
+          <td class="collapsible">
+            <div class="code-block-container">
+                            <pre><code class="language-json">
+{
+    "type" : {
+        "TYPE_MODEL_VALUE" : "STRING"
+    },
+    "description" : "Default cache scope for list and discover responses. Valid values are \"public\" and \"private\". Defaults to \"public\".",
+    "expressions-allowed" : true,
+    "required" : false,
+    "nillable" : true,
+    "default" : "public",
+    "allowed" : [
+        "private",
+        "public"
+    ],
+    "stability" : "experimental",
+    "access-type" : "read-write",
+    "storage" : "configuration",
+    "restart-required" : "all-services",
+    "capability-reference" : null
+}</code></pre>
+            </div>
+          </td>
+        </tr>
+      </table>
+    </div>
+  </li>
+  <li>
+    <span class="toggle-link">
+      <a id="cache-ttl" href="#cache-ttl" class="">
+         <abbr title="Experimental feature">&#x1F174;</abbr>&nbsp;
+         cache-ttl</a> - Default cache TTL in milliseconds for list and discover responses. Defaults to 3600000 (1 hour). A value of 0 disables cache TTL emission.
+    </span>
+    <div class="collapsible">
+
+
+      <table>
+        <tr>
+          <td>Type</td>
+          <td>LONG</td>
+        </tr>
+        <tr>
+          <td>Default Value</td>
+          <td>3600000</td>
+        </tr>
+        <tr>
+          <td>Unit</td>
+          <td>MILLISECONDS</td>
+        </tr>
+        <tr>
+          <td>Is the attribute nillable?</td>
+          <td>true</td>
+        </tr>
+        <tr>
+          <td>Does the attribute allow expression?</td>
+          <td>true</td>
+        </tr>
+        <tr>
+          <td>Where is the attribute stored?</td>
+          <td>configuration</td>
+        </tr>
+        <tr>
+          <td>Access Type</td>
+          <td>read-write</td>
+        </tr>
+        <tr>
+          <td>Is restarted required?</td>
+          <td>all-services</td>
+        </tr>
+        <tr>
+          <td>Stability Level</td>
+          <td>experimental</td>
+        </tr>
+        <tr>
+          <td class="toggle-link">Raw DMR model</td>
+          <td class="collapsible">
+            <div class="code-block-container">
+                            <pre><code class="language-json">
+{
+    "type" : {
+        "TYPE_MODEL_VALUE" : "LONG"
+    },
+    "description" : "Default cache TTL in milliseconds for list and discover responses. Defaults to 3600000 (1 hour). A value of 0 disables cache TTL emission.",
+    "expressions-allowed" : true,
+    "required" : false,
+    "nillable" : true,
+    "default" : 3600000,
+    "unit" : "MILLISECONDS",
+    "stability" : "experimental",
+    "access-type" : "read-write",
+    "storage" : "configuration",
+    "restart-required" : "all-services",
+    "capability-reference" : null
+}</code></pre>
+            </div>
+          </td>
+        </tr>
+      </table>
+    </div>
+  </li>
+  <li>
+    <span class="toggle-link">
+      <a id="messages-path" href="#messages-path" class="">
+         <abbr title="Experimental feature">&#x1F174;</abbr>&nbsp;
+         messages-path</a> - This is the context path for the messages endpoint
+    </span>
+    <div class="collapsible">
+
+
+      <table>
+        <tr>
+          <td>Type</td>
+          <td>STRING</td>
+        </tr>
+        <tr>
+          <td>Default Value</td>
+          <td>messages</td>
+        </tr>
+        <tr>
+          <td>Does the attribute allow expression?</td>
+          <td>true</td>
+        </tr>
+        <tr>
+          <td>Where is the attribute stored?</td>
+          <td>configuration</td>
+        </tr>
+        <tr>
+          <td>Access Type</td>
+          <td>read-write</td>
+        </tr>
+        <tr>
+          <td>Is restarted required?</td>
+          <td>all-services</td>
+        </tr>
+        <tr>
+          <td>Stability Level</td>
+          <td>experimental</td>
+        </tr>
+        <tr>
+          <td class="toggle-link">Raw DMR model</td>
+          <td class="collapsible">
+            <div class="code-block-container">
+                            <pre><code class="language-json">
+{
+    "type" : {
+        "TYPE_MODEL_VALUE" : "STRING"
+    },
+    "description" : "This is the context path for the messages endpoint",
+    "expressions-allowed" : true,
+    "required" : true,
+    "nillable" : false,
+    "default" : "messages",
+    "stability" : "experimental",
+    "access-type" : "read-write",
+    "storage" : "configuration",
+    "restart-required" : "all-services",
+    "capability-reference" : null
+}</code></pre>
+            </div>
+          </td>
+        </tr>
+      </table>
+    </div>
+  </li>
+  <li>
+    <span class="toggle-link">
+      <a id="page-size" href="#page-size" class="">
+         <abbr title="Experimental feature">&#x1F174;</abbr>&nbsp;
+         page-size</a> - Maximum number of items per paginated list response (tools, prompts, resources, resource templates). A value of 0 disables pagination and returns all items.
+    </span>
+    <div class="collapsible">
+
+
+      <table>
+        <tr>
+          <td>Type</td>
+          <td>INT</td>
+        </tr>
+        <tr>
+          <td>Default Value</td>
+          <td>0</td>
+        </tr>
+        <tr>
+          <td>Is the attribute nillable?</td>
+          <td>true</td>
+        </tr>
+        <tr>
+          <td>Does the attribute allow expression?</td>
+          <td>true</td>
+        </tr>
+        <tr>
+          <td>Where is the attribute stored?</td>
+          <td>configuration</td>
+        </tr>
+        <tr>
+          <td>Access Type</td>
+          <td>read-write</td>
+        </tr>
+        <tr>
+          <td>Is restarted required?</td>
+          <td>all-services</td>
+        </tr>
+        <tr>
+          <td>Stability Level</td>
+          <td>experimental</td>
+        </tr>
+        <tr>
+          <td class="toggle-link">Raw DMR model</td>
+          <td class="collapsible">
+            <div class="code-block-container">
+                            <pre><code class="language-json">
+{
+    "type" : {
+        "TYPE_MODEL_VALUE" : "INT"
+    },
+    "description" : "Maximum number of items per paginated list response (tools, prompts, resources, resource templates). A value of 0 disables pagination and returns all items.",
+    "expressions-allowed" : true,
+    "required" : false,
+    "nillable" : true,
+    "default" : 0,
+    "stability" : "experimental",
+    "access-type" : "read-write",
+    "storage" : "configuration",
+    "restart-required" : "all-services",
+    "capability-reference" : null
+}</code></pre>
+            </div>
+          </td>
+        </tr>
+      </table>
+    </div>
+  </li>
+  <li>
+    <span class="toggle-link">
+      <a id="request-state-secret" href="#request-state-secret" class="">
+         <abbr title="Experimental feature">&#x1F174;</abbr>&nbsp;
+         request-state-secret</a> - Credential (from a Credential Store), holding a secret key, used to sign requestState tokens for multi-round tool results. When set, enables MRTR support; tokens survive restarts and are valid across cluster members sharing the same secret.
+    </span>
+    <div class="collapsible">
+
+
+      <table>
+        <tr>
+          <td>Type</td>
+          <td>OBJECT</td>
+        </tr>
+        <tr>
+          <td>Is the attribute nillable?</td>
+          <td>true</td>
+        </tr>
+        <tr>
+          <td>Where is the attribute stored?</td>
+          <td>configuration</td>
+        </tr>
+        <tr>
+          <td>Access Type</td>
+          <td>read-write</td>
+        </tr>
+        <tr>
+          <td>Is restarted required?</td>
+          <td>all-services</td>
+        </tr>
+        <tr>
+          <td>Stability Level</td>
+          <td>experimental</td>
+        </tr>
+        <tr>
+          <td class="toggle-link">Raw DMR model</td>
+          <td class="collapsible">
+            <div class="code-block-container">
+                            <pre><code class="language-json">
+{
+    "type" : {
+        "TYPE_MODEL_VALUE" : "OBJECT"
+    },
+    "description" : "Credential (from a Credential Store), holding a secret key, used to sign requestState tokens for multi-round tool results. When set, enables MRTR support; tokens survive restarts and are valid across cluster members sharing the same secret.",
+    "expressions-allowed" : false,
+    "required" : false,
+    "nillable" : true,
+    "stability" : "experimental",
+    "access-constraints" : {"sensitive" : {"credential" : {"type" : "core"}}},
+    "value-type" : {
+        "store" : {
+            "type" : {
+                "TYPE_MODEL_VALUE" : "STRING"
+            },
+            "description" : "The name of the credential store holding the alias to credential",
+            "expressions-allowed" : false,
+            "required" : true,
+            "nillable" : false,
+            "capability-reference" : "org.wildfly.security.credential-store",
+            "min-length" : 1,
+            "max-length" : 2147483647,
+            "stability" : "experimental"
+        },
+        "alias" : {
+            "type" : {
+                "TYPE_MODEL_VALUE" : "STRING"
+            },
+            "description" : "The alias which denotes stored secret or credential in the store",
+            "expressions-allowed" : true,
+            "required" : true,
+            "nillable" : false,
+            "min-length" : 1,
+            "max-length" : 2147483647,
+            "stability" : "experimental"
+        }
+    },
+    "access-type" : "read-write",
+    "storage" : "configuration",
+    "restart-required" : "all-services",
+    "capability-reference" : null
+}</code></pre>
+            </div>
+          </td>
+        </tr>
+      </table>
+    </div>
+  </li>
+  <li>
+    <span class="toggle-link">
+      <a id="request-timeout" href="#request-timeout" class="">
+         <abbr title="Experimental feature">&#x1F174;</abbr>&nbsp;
+         request-timeout</a> - Maximum time to wait for a single request (e.g. tool call) to complete before returning a timeout error. Defaults to 5 minutes.
+    </span>
+    <div class="collapsible">
+
+
+      <table>
+        <tr>
+          <td>Type</td>
+          <td>LONG</td>
+        </tr>
+        <tr>
+          <td>Default Value</td>
+          <td>300</td>
+        </tr>
+        <tr>
+          <td>Unit</td>
+          <td>SECONDS</td>
+        </tr>
+        <tr>
+          <td>Is the attribute nillable?</td>
+          <td>true</td>
+        </tr>
+        <tr>
+          <td>Does the attribute allow expression?</td>
+          <td>true</td>
+        </tr>
+        <tr>
+          <td>Where is the attribute stored?</td>
+          <td>configuration</td>
+        </tr>
+        <tr>
+          <td>Access Type</td>
+          <td>read-write</td>
+        </tr>
+        <tr>
+          <td>Is restarted required?</td>
+          <td>all-services</td>
+        </tr>
+        <tr>
+          <td>Stability Level</td>
+          <td>experimental</td>
+        </tr>
+        <tr>
+          <td class="toggle-link">Raw DMR model</td>
+          <td class="collapsible">
+            <div class="code-block-container">
+                            <pre><code class="language-json">
+{
+    "type" : {
+        "TYPE_MODEL_VALUE" : "LONG"
+    },
+    "description" : "Maximum time to wait for a single request (e.g. tool call) to complete before returning a timeout error. Defaults to 5 minutes.",
+    "expressions-allowed" : true,
+    "required" : false,
+    "nillable" : true,
+    "default" : 300,
+    "unit" : "SECONDS",
+    "stability" : "experimental",
+    "access-type" : "read-write",
+    "storage" : "configuration",
+    "restart-required" : "all-services",
+    "capability-reference" : null
+}</code></pre>
+            </div>
+          </td>
+        </tr>
+      </table>
+    </div>
+  </li>
+  <li>
+    <span class="toggle-link">
+      <a id="sse-path" href="#sse-path" class="">
+         <abbr title="Experimental feature">&#x1F174;</abbr>&nbsp;
+         sse-path</a> - This is the context path for the SSE endpoint
+    </span>
+    <div class="collapsible">
+
+
+      <table>
+        <tr>
+          <td>Type</td>
+          <td>STRING</td>
+        </tr>
+        <tr>
+          <td>Default Value</td>
+          <td>sse</td>
+        </tr>
+        <tr>
+          <td>Does the attribute allow expression?</td>
+          <td>true</td>
+        </tr>
+        <tr>
+          <td>Where is the attribute stored?</td>
+          <td>configuration</td>
+        </tr>
+        <tr>
+          <td>Access Type</td>
+          <td>read-write</td>
+        </tr>
+        <tr>
+          <td>Is restarted required?</td>
+          <td>all-services</td>
+        </tr>
+        <tr>
+          <td>Stability Level</td>
+          <td>experimental</td>
+        </tr>
+        <tr>
+          <td class="toggle-link">Raw DMR model</td>
+          <td class="collapsible">
+            <div class="code-block-container">
+                            <pre><code class="language-json">
+{
+    "type" : {
+        "TYPE_MODEL_VALUE" : "STRING"
+    },
+    "description" : "This is the context path for the SSE endpoint",
+    "expressions-allowed" : true,
+    "required" : true,
+    "nillable" : false,
+    "default" : "sse",
+    "stability" : "experimental",
+    "access-type" : "read-write",
+    "storage" : "configuration",
+    "restart-required" : "all-services",
+    "capability-reference" : null
+}</code></pre>
+            </div>
+          </td>
+        </tr>
+      </table>
+    </div>
+  </li>
+  <li>
+    <span class="toggle-link">
+      <a id="streamable-path" href="#streamable-path" class="">
+         <abbr title="Experimental feature">&#x1F174;</abbr>&nbsp;
+         streamable-path</a> - This is the context path for the streamable endpoint
+    </span>
+    <div class="collapsible">
+
+
+      <table>
+        <tr>
+          <td>Type</td>
+          <td>STRING</td>
+        </tr>
+        <tr>
+          <td>Default Value</td>
+          <td>streamable</td>
+        </tr>
+        <tr>
+          <td>Does the attribute allow expression?</td>
+          <td>true</td>
+        </tr>
+        <tr>
+          <td>Where is the attribute stored?</td>
+          <td>configuration</td>
+        </tr>
+        <tr>
+          <td>Access Type</td>
+          <td>read-write</td>
+        </tr>
+        <tr>
+          <td>Is restarted required?</td>
+          <td>all-services</td>
+        </tr>
+        <tr>
+          <td>Stability Level</td>
+          <td>experimental</td>
+        </tr>
+        <tr>
+          <td class="toggle-link">Raw DMR model</td>
+          <td class="collapsible">
+            <div class="code-block-container">
+                            <pre><code class="language-json">
+{
+    "type" : {
+        "TYPE_MODEL_VALUE" : "STRING"
+    },
+    "description" : "This is the context path for the streamable endpoint",
+    "expressions-allowed" : true,
+    "required" : true,
+    "nillable" : false,
+    "default" : "streamable",
+    "stability" : "experimental",
+    "access-type" : "read-write",
+    "storage" : "configuration",
+    "restart-required" : "all-services",
+    "capability-reference" : null
+}</code></pre>
+            </div>
+          </td>
+        </tr>
+      </table>
+    </div>
+  </li>
+  <li>
+    <span class="toggle-link">
+      <a id="timeout" href="#timeout" class="">
+         <abbr title="Experimental feature">&#x1F174;</abbr>&nbsp;
+         timeout</a> - Idle connection timeout in seconds. Connections that have been inactive for longer than this value will be automatically closed.
+    </span>
+    <div class="collapsible">
+
+
+      <table>
+        <tr>
+          <td>Type</td>
+          <td>LONG</td>
+        </tr>
+        <tr>
+          <td>Default Value</td>
+          <td>1800</td>
+        </tr>
+        <tr>
+          <td>Unit</td>
+          <td>SECONDS</td>
+        </tr>
+        <tr>
+          <td>Is the attribute nillable?</td>
+          <td>true</td>
+        </tr>
+        <tr>
+          <td>Does the attribute allow expression?</td>
+          <td>true</td>
+        </tr>
+        <tr>
+          <td>Where is the attribute stored?</td>
+          <td>configuration</td>
+        </tr>
+        <tr>
+          <td>Access Type</td>
+          <td>read-write</td>
+        </tr>
+        <tr>
+          <td>Is restarted required?</td>
+          <td>all-services</td>
+        </tr>
+        <tr>
+          <td>Stability Level</td>
+          <td>experimental</td>
+        </tr>
+        <tr>
+          <td class="toggle-link">Raw DMR model</td>
+          <td class="collapsible">
+            <div class="code-block-container">
+                            <pre><code class="language-json">
+{
+    "type" : {
+        "TYPE_MODEL_VALUE" : "LONG"
+    },
+    "description" : "Idle connection timeout in seconds. Connections that have been inactive for longer than this value will be automatically closed.",
+    "expressions-allowed" : true,
+    "required" : false,
+    "nillable" : true,
+    "default" : 1800,
+    "unit" : "SECONDS",
+    "stability" : "experimental",
+    "access-type" : "read-write",
+    "storage" : "configuration",
+    "restart-required" : "all-services",
+    "capability-reference" : null
+}</code></pre>
+            </div>
+          </td>
+        </tr>
+      </table>
+    </div>
+  </li>
+</ul>
+<h2>Operations (2)</h2>
+<ul class="operations">
+  <li>
+    <span class="toggle-link">
+      <a id="add" href="#add" class="">
+      <abbr title="Experimental feature">&#x1F174;</abbr>&nbsp;
+      add</a> - This operation adds the mcp subsystem
+    </span>
+    <div class="collapsible">
+
+
+      <table>
+        <thead>
+        <tr>
+          <th>Request Parameter</th>
+          <th>Type</th>
+          <th>Required</th>
+          <th>Expressions Allowed</th>
+          <th>Default value</th>
+          <th>Description</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+          <td>allow-unsigned-request-state</td>
+          <td>BOOLEAN</td>
+          <td>false</td>
+          <td>true</td>
+          <td>false</td>
+          <td>Accept unsigned requestState.</td>
+        </tr>
+        <tr>
+          <td>allowed-origins</td>
+          <td>LIST</td>
+          <td>false</td>
+          <td>true</td>
+          <td></td>
+          <td>List of additional hostnames or origins allowed by DNS rebinding validation. Localhost addresses are always permitted. Use this to allow external hostnames that legitimately reach the server.</td>
+        </tr>
+        <tr>
+          <td>cache-scope</td>
+          <td>STRING</td>
+          <td>false</td>
+          <td>true</td>
+          <td>public</td>
+          <td>Default cache scope for list and discover responses. Valid values are "public" and "private". Defaults to "public".</td>
+        </tr>
+        <tr>
+          <td>cache-ttl</td>
+          <td>LONG</td>
+          <td>false</td>
+          <td>true</td>
+          <td>3600000</td>
+          <td>Default cache TTL in milliseconds for list and discover responses. Defaults to 3600000 (1 hour). A value of 0 disables cache TTL emission.</td>
+        </tr>
+        <tr>
+          <td>messages-path</td>
+          <td>STRING</td>
+          <td>true</td>
+          <td>true</td>
+          <td>messages</td>
+          <td>This is the context path for the messages endpoint</td>
+        </tr>
+        <tr>
+          <td>page-size</td>
+          <td>INT</td>
+          <td>false</td>
+          <td>true</td>
+          <td>0</td>
+          <td>Maximum number of items per paginated list response (tools, prompts, resources, resource templates). A value of 0 disables pagination and returns all items.</td>
+        </tr>
+        <tr>
+          <td>request-state-secret</td>
+          <td>OBJECT</td>
+          <td>false</td>
+          <td>false</td>
+          <td></td>
+          <td>Credential (from a Credential Store), holding a secret key, used to sign requestState tokens for multi-round tool results. When set, enables MRTR support; tokens survive restarts and are valid across cluster members sharing the same secret.</td>
+        </tr>
+        <tr>
+          <td>request-timeout</td>
+          <td>LONG</td>
+          <td>false</td>
+          <td>true</td>
+          <td>300</td>
+          <td>Maximum time to wait for a single request (e.g. tool call) to complete before returning a timeout error. Defaults to 5 minutes.</td>
+        </tr>
+        <tr>
+          <td>sse-path</td>
+          <td>STRING</td>
+          <td>true</td>
+          <td>true</td>
+          <td>sse</td>
+          <td>This is the context path for the SSE endpoint</td>
+        </tr>
+        <tr>
+          <td>streamable-path</td>
+          <td>STRING</td>
+          <td>true</td>
+          <td>true</td>
+          <td>streamable</td>
+          <td>This is the context path for the streamable endpoint</td>
+        </tr>
+        <tr>
+          <td>timeout</td>
+          <td>LONG</td>
+          <td>false</td>
+          <td>true</td>
+          <td>1800</td>
+          <td>Idle connection timeout in seconds. Connections that have been inactive for longer than this value will be automatically closed.</td>
+        </tr>
+        </tbody>
+      </table>
+
+
+      <table>
+        <tr>
+          <td class="toggle-link">Raw DMR model</td>
+          <td class="collapsible">
+            <div class="code-block-container">
+              <pre><code class="language-json">
+{
+    "operation-name" : "add",
+    "description" : "This operation adds the mcp subsystem",
+    "request-properties" : {
+        "allow-unsigned-request-state" : {
+            "type" : {
+                "TYPE_MODEL_VALUE" : "BOOLEAN"
+            },
+            "description" : "Accept unsigned requestState.",
+            "expressions-allowed" : true,
+            "required" : false,
+            "nillable" : true,
+            "default" : false,
+            "stability" : "experimental"
+        },
+        "allowed-origins" : {
+            "type" : {
+                "TYPE_MODEL_VALUE" : "LIST"
+            },
+            "description" : "List of additional hostnames or origins allowed by DNS rebinding validation. Localhost addresses are always permitted. Use this to allow external hostnames that legitimately reach the server.",
+            "expressions-allowed" : true,
+            "required" : false,
+            "nillable" : true,
+            "min-length" : 0,
+            "max-length" : 2147483647,
+            "stability" : "experimental",
+            "value-type" : {
+                "TYPE_MODEL_VALUE" : "STRING"
+            }
+        },
+        "cache-scope" : {
+            "type" : {
+                "TYPE_MODEL_VALUE" : "STRING"
+            },
+            "description" : "Default cache scope for list and discover responses. Valid values are \"public\" and \"private\". Defaults to \"public\".",
+            "expressions-allowed" : true,
+            "required" : false,
+            "nillable" : true,
+            "default" : "public",
+            "allowed" : [
+                "private",
+                "public"
+            ],
+            "stability" : "experimental"
+        },
+        "cache-ttl" : {
+            "type" : {
+                "TYPE_MODEL_VALUE" : "LONG"
+            },
+            "description" : "Default cache TTL in milliseconds for list and discover responses. Defaults to 3600000 (1 hour). A value of 0 disables cache TTL emission.",
+            "expressions-allowed" : true,
+            "required" : false,
+            "nillable" : true,
+            "default" : 3600000,
+            "unit" : "MILLISECONDS",
+            "stability" : "experimental"
+        },
+        "messages-path" : {
+            "type" : {
+                "TYPE_MODEL_VALUE" : "STRING"
+            },
+            "description" : "This is the context path for the messages endpoint",
+            "expressions-allowed" : true,
+            "required" : true,
+            "nillable" : false,
+            "default" : "messages",
+            "stability" : "experimental"
+        },
+        "page-size" : {
+            "type" : {
+                "TYPE_MODEL_VALUE" : "INT"
+            },
+            "description" : "Maximum number of items per paginated list response (tools, prompts, resources, resource templates). A value of 0 disables pagination and returns all items.",
+            "expressions-allowed" : true,
+            "required" : false,
+            "nillable" : true,
+            "default" : 0,
+            "stability" : "experimental"
+        },
+        "request-state-secret" : {
+            "type" : {
+                "TYPE_MODEL_VALUE" : "OBJECT"
+            },
+            "description" : "Credential (from a Credential Store), holding a secret key, used to sign requestState tokens for multi-round tool results. When set, enables MRTR support; tokens survive restarts and are valid across cluster members sharing the same secret.",
+            "expressions-allowed" : false,
+            "required" : false,
+            "nillable" : true,
+            "stability" : "experimental",
+            "value-type" : {
+                "store" : {
+                    "type" : {
+                        "TYPE_MODEL_VALUE" : "STRING"
+                    },
+                    "description" : "The name of the credential store holding the alias to credential",
+                    "expressions-allowed" : false,
+                    "required" : true,
+                    "nillable" : false,
+                    "capability-reference" : "org.wildfly.security.credential-store",
+                    "min-length" : 1,
+                    "max-length" : 2147483647,
+                    "stability" : "experimental"
+                },
+                "alias" : {
+                    "type" : {
+                        "TYPE_MODEL_VALUE" : "STRING"
+                    },
+                    "description" : "The alias which denotes stored secret or credential in the store",
+                    "expressions-allowed" : true,
+                    "required" : true,
+                    "nillable" : false,
+                    "min-length" : 1,
+                    "max-length" : 2147483647,
+                    "stability" : "experimental"
+                }
+            }
+        },
+        "request-timeout" : {
+            "type" : {
+                "TYPE_MODEL_VALUE" : "LONG"
+            },
+            "description" : "Maximum time to wait for a single request (e.g. tool call) to complete before returning a timeout error. Defaults to 5 minutes.",
+            "expressions-allowed" : true,
+            "required" : false,
+            "nillable" : true,
+            "default" : 300,
+            "unit" : "SECONDS",
+            "stability" : "experimental"
+        },
+        "sse-path" : {
+            "type" : {
+                "TYPE_MODEL_VALUE" : "STRING"
+            },
+            "description" : "This is the context path for the SSE endpoint",
+            "expressions-allowed" : true,
+            "required" : true,
+            "nillable" : false,
+            "default" : "sse",
+            "stability" : "experimental"
+        },
+        "streamable-path" : {
+            "type" : {
+                "TYPE_MODEL_VALUE" : "STRING"
+            },
+            "description" : "This is the context path for the streamable endpoint",
+            "expressions-allowed" : true,
+            "required" : true,
+            "nillable" : false,
+            "default" : "streamable",
+            "stability" : "experimental"
+        },
+        "timeout" : {
+            "type" : {
+                "TYPE_MODEL_VALUE" : "LONG"
+            },
+            "description" : "Idle connection timeout in seconds. Connections that have been inactive for longer than this value will be automatically closed.",
+            "expressions-allowed" : true,
+            "required" : false,
+            "nillable" : true,
+            "default" : 1800,
+            "unit" : "SECONDS",
+            "stability" : "experimental"
+        }
+    },
+    "reply-properties" : {},
+    "stability" : "experimental",
+    "read-only" : false,
+    "restart-required" : "all-services",
+    "runtime-only" : false
+}</code></pre>
+            </div>
+          </td>
+        </tr>
+      </table>
+    </div>
+  </li>
+  <li>
+    <span class="toggle-link">
+      <a id="remove" href="#remove" class="">
+      remove</a> - This operation removes the mcp subsystem
+    </span>
+    <div class="collapsible">
+
+
+
+
+      <table>
+        <tr>
+          <td class="toggle-link">Raw DMR model</td>
+          <td class="collapsible">
+            <div class="code-block-container">
+              <pre><code class="language-json">
+{
+    "operation-name" : "remove",
+    "description" : "This operation removes the mcp subsystem",
+    "request-properties" : {},
+    "reply-properties" : {},
+    "stability" : "default",
+    "read-only" : false,
+    "restart-required" : "all-services",
+    "runtime-only" : false
+}</code></pre>
+            </div>
+          </td>
+        </tr>
+      </table>
+    </div>
+  </li>
+</ul>
+<h2>Galleon Features</h2>
+<p>Galleon features are to be used when creating Galleon feature-packs.</p>
+<ul class="attributes">
+  <li>
+  <span class="toggle-link">subsystem.mcp</span>
+  <div class="collapsible">
+    <div class="code-block-container">
+      <pre>
+        <code id="feature" class="language-xml">
+&lt;feature spec="subsystem.mcp"&gt;
+  &lt;param name="allow-unsigned-request-state" value="{value}"/&gt;
+  &lt;param name="allowed-origins" value="{value}"/&gt;
+  &lt;param name="cache-scope" value="{value}"/&gt;
+  &lt;param name="cache-ttl" value="{value}"/&gt;
+  &lt;param name="messages-path" value="{value}"/&gt;
+  &lt;param name="page-size" value="{value}"/&gt;
+  &lt;param name="request-state-secret" value="{value}"/&gt;
+  &lt;param name="request-timeout" value="{value}"/&gt;
+  &lt;param name="sse-path" value="{value}"/&gt;
+  &lt;param name="streamable-path" value="{value}"/&gt;
+  &lt;param name="timeout" value="{value}"/&gt;
+&lt;feature/&gt;
+        </code>
+      </pre>
+      <button class="copy-btn" onclick="copyToClipboard('feature')" title="Copy to clipboard">📋</button>
+    </div>
+  </div>
+  </li>
+</ul>
+
+<footer>
+  <hr />
+</footer></div>
+</body>
+</html>

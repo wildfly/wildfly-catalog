@@ -1,0 +1,966 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Log Message Reference</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="container">
+  <h1>Log and Exception Message Code Reference</h1>
+
+  <h2 id="WFAI">WFAI&nbsp;<a href="#WFAI" class="anchor-link">§</a></h2>
+
+  <table>
+    <thead>
+    <tr>
+      <th>Code</th>
+      <th>Level</th>
+      <th>Return Type</th>
+      <th>Message</th>
+    </tr>
+    </thead>
+    <tbody>
+      <tr id="WFAI00001">
+        <td><a href="#WFAI00001">WFAI00001</a></td>
+        <td>WARN</td>
+        <td>void</td>
+        <td>The deployment does not have Jakarta Dependency Injection enabled.</td>
+      </tr>
+      <tr id="WFAI00002">
+        <td><a href="#WFAI00002">WFAI00002</a></td>
+        <td></td>
+        <td>org.jboss.as.server.deployment.DeploymentUnitProcessingException</td>
+        <td>Unable to resolve annotation index for deployment unit: %s</td>
+      </tr>
+      <tr id="WFAI00003">
+        <td><a href="#WFAI00003">WFAI00003</a></td>
+        <td></td>
+        <td>org.jboss.as.controller.OperationFailedException</td>
+        <td>Couldn't access the Chat Language Model called %s</td>
+      </tr>
+      <tr id="WFAI00004">
+        <td><a href="#WFAI00004">WFAI00004</a></td>
+        <td>INFO</td>
+        <td>void</td>
+        <td>No OpenTelemetry support available for AI</td>
+      </tr>
+      <tr id="WFAI00005">
+        <td><a href="#WFAI00005">WFAI00005</a></td>
+        <td>ERROR</td>
+        <td>void</td>
+        <td>Couldn't load the EmbeddingModel %s from module %s</td>
+      </tr>
+      <tr id="WFAI00006">
+        <td><a href="#WFAI00006">WFAI00006</a></td>
+        <td>ERROR</td>
+        <td>void</td>
+        <td>Couldn't get the class type for %s to be able to check what to inject</td>
+      </tr>
+      <tr id="WFAI00007">
+        <td><a href="#WFAI00007">WFAI00007</a></td>
+        <td></td>
+        <td>org.jboss.as.controller.OperationFailedException</td>
+        <td>Invalid module identifier '%s': %s</td>
+      </tr>
+      <tr id="WFAI00008">
+        <td><a href="#WFAI00008">WFAI00008</a></td>
+        <td>ERROR</td>
+        <td>void</td>
+        <td>Couldn't register the deployment resource for the Chat Language Model %s</td>
+      </tr>
+    </tbody>
+  </table>
+  <h2 id="WFAIINJC">WFAIINJC&nbsp;<a href="#WFAIINJC" class="anchor-link">§</a></h2>
+
+  <table>
+    <thead>
+    <tr>
+      <th>Code</th>
+      <th>Level</th>
+      <th>Return Type</th>
+      <th>Message</th>
+    </tr>
+    </thead>
+    <tbody>
+      <tr id="WFAIINJC00001">
+        <td><a href="#WFAIINJC00001">WFAIINJC00001</a></td>
+        <td></td>
+        <td>java.lang.IllegalStateException</td>
+        <td>The bean name %s is expecting a %s while the llm is configured as streaming %s</td>
+      </tr>
+      <tr id="WFAIINJC00002">
+        <td><a href="#WFAIINJC00002">WFAIINJC00002</a></td>
+        <td>INFO</td>
+        <td>void</td>
+        <td>Bean %s of type %s has been produced</td>
+      </tr>
+      <tr id="WFAIINJC00003">
+        <td><a href="#WFAIINJC00003">WFAIINJC00003</a></td>
+        <td>WARN</td>
+        <td>void</td>
+        <td>Ignoring invalid Gemini safety setting '%s' = '%s'</td>
+      </tr>
+    </tbody>
+  </table>
+  <h2 id="WFMCP">WFMCP&nbsp;<a href="#WFMCP" class="anchor-link">§</a></h2>
+
+  <table>
+    <thead>
+    <tr>
+      <th>Code</th>
+      <th>Level</th>
+      <th>Return Type</th>
+      <th>Message</th>
+    </tr>
+    </thead>
+    <tbody>
+      <tr id="WFMCP00000">
+        <td><a href="#WFMCP00000">WFMCP00000</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>Unknown session: %s</td>
+      </tr>
+      <tr id="WFMCP00000">
+        <td><a href="#WFMCP00000">WFMCP00000</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>Missing Mcp-Session-Id header; required to terminate a session</td>
+      </tr>
+      <tr id="WFMCP00000">
+        <td><a href="#WFMCP00000">WFMCP00000</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>Invalid JSON</td>
+      </tr>
+      <tr id="WFMCP00000">
+        <td><a href="#WFMCP00000">WFMCP00000</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>JSON-RPC batch requests are not supported; send one request per POST</td>
+      </tr>
+      <tr id="WFMCP00000">
+        <td><a href="#WFMCP00000">WFMCP00000</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>Expected a JSON object</td>
+      </tr>
+      <tr id="WFMCP00000">
+        <td><a href="#WFMCP00000">WFMCP00000</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>Unsupported protocol version: %s</td>
+      </tr>
+      <tr id="WFMCP00000">
+        <td><a href="#WFMCP00000">WFMCP00000</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>MCP-Protocol-Version header '%s' does not match session's negotiated version '%s'</td>
+      </tr>
+      <tr id="WFMCP00000">
+        <td><a href="#WFMCP00000">WFMCP00000</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>Missing Mcp-Method header; required for protocol version 2026-07-28</td>
+      </tr>
+      <tr id="WFMCP00000">
+        <td><a href="#WFMCP00000">WFMCP00000</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>Mcp-Method header '%s' does not match JSON-RPC method '%s'</td>
+      </tr>
+      <tr id="WFMCP00000">
+        <td><a href="#WFMCP00000">WFMCP00000</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>Missing Mcp-Name header; required for %s when params contains a name</td>
+      </tr>
+      <tr id="WFMCP00000">
+        <td><a href="#WFMCP00000">WFMCP00000</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>Mcp-Name header '%s' does not match JSON-RPC params.name '%s'</td>
+      </tr>
+      <tr id="WFMCP00000">
+        <td><a href="#WFMCP00000">WFMCP00000</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>Mcp-Param-%s header contains invalid Base64 encoding</td>
+      </tr>
+      <tr id="WFMCP00000">
+        <td><a href="#WFMCP00000">WFMCP00000</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>Mcp-Param-%s header '%s' does not match body parameter '%s'</td>
+      </tr>
+      <tr id="WFMCP00000">
+        <td><a href="#WFMCP00000">WFMCP00000</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>Missing Mcp-Param-%s header; required when params.arguments.%s is present</td>
+      </tr>
+      <tr id="WFMCP00000">
+        <td><a href="#WFMCP00000">WFMCP00000</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>Response envelopes are not accepted on stateless endpoints</td>
+      </tr>
+      <tr id="WFMCP00000">
+        <td><a href="#WFMCP00000">WFMCP00000</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>MCP-Protocol-Version header '%s' does not match _meta protocolVersion '%s'</td>
+      </tr>
+      <tr id="WFMCP00000">
+        <td><a href="#WFMCP00000">WFMCP00000</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>Missing required _meta with '%s' and '%s' for protocol version 2026-07-28</td>
+      </tr>
+      <tr id="WFMCP00000">
+        <td><a href="#WFMCP00000">WFMCP00000</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>Request timed out</td>
+      </tr>
+      <tr id="WFMCP00000">
+        <td><a href="#WFMCP00000">WFMCP00000</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>Request processing interrupted</td>
+      </tr>
+      <tr id="WFMCP00000">
+        <td><a href="#WFMCP00000">WFMCP00000</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>No response generated</td>
+      </tr>
+      <tr id="WFMCP00000">
+        <td><a href="#WFMCP00000">WFMCP00000</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>Invalid jsonrpc version: %s</td>
+      </tr>
+      <tr id="WFMCP00000">
+        <td><a href="#WFMCP00000">WFMCP00000</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>Method not set</td>
+      </tr>
+      <tr id="WFMCP00000">
+        <td><a href="#WFMCP00000">WFMCP00000</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>Missing connection ID</td>
+      </tr>
+      <tr id="WFMCP00000">
+        <td><a href="#WFMCP00000">WFMCP00000</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>Reference not found</td>
+      </tr>
+      <tr id="WFMCP00000">
+        <td><a href="#WFMCP00000">WFMCP00000</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>Reference type not found</td>
+      </tr>
+      <tr id="WFMCP00000">
+        <td><a href="#WFMCP00000">WFMCP00000</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>Argument not found</td>
+      </tr>
+      <tr id="WFMCP00000">
+        <td><a href="#WFMCP00000">WFMCP00000</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>Unsupported reference found: %s</td>
+      </tr>
+      <tr id="WFMCP00000">
+        <td><a href="#WFMCP00000">WFMCP00000</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>Invalid requestState: %s</td>
+      </tr>
+      <tr id="WFMCP00000">
+        <td><a href="#WFMCP00000">WFMCP00000</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>The first message from the client must be "initialize": %s</td>
+      </tr>
+      <tr id="WFMCP00000">
+        <td><a href="#WFMCP00000">WFMCP00000</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>Initialization params not found</td>
+      </tr>
+      <tr id="WFMCP00000">
+        <td><a href="#WFMCP00000">WFMCP00000</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>Unable to initialize connection [connectionId: %s]</td>
+      </tr>
+      <tr id="WFMCP00000">
+        <td><a href="#WFMCP00000">WFMCP00000</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>Client not initialized yet [%s]</td>
+      </tr>
+      <tr id="WFMCP00000">
+        <td><a href="#WFMCP00000">WFMCP00000</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>Missing params</td>
+      </tr>
+      <tr id="WFMCP00000">
+        <td><a href="#WFMCP00000">WFMCP00000</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>'%s' must be an object</td>
+      </tr>
+      <tr id="WFMCP00000">
+        <td><a href="#WFMCP00000">WFMCP00000</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>'%s' must be an array</td>
+      </tr>
+      <tr id="WFMCP00000">
+        <td><a href="#WFMCP00000">WFMCP00000</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>Each subscription must be an object</td>
+      </tr>
+      <tr id="WFMCP00000">
+        <td><a href="#WFMCP00000">WFMCP00000</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>Missing 'notifications' or 'subscriptions' field</td>
+      </tr>
+      <tr id="WFMCP00000">
+        <td><a href="#WFMCP00000">WFMCP00000</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>Client does not support required capability: %s</td>
+      </tr>
+      <tr id="WFMCP00000">
+        <td><a href="#WFMCP00000">WFMCP00000</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>Invocation failed</td>
+      </tr>
+      <tr id="WFMCP00001">
+        <td><a href="#WFMCP00001">WFMCP00001</a></td>
+        <td>WARN</td>
+        <td>void</td>
+        <td>The deployment does not have Jakarta Dependency Injection enabled.</td>
+      </tr>
+      <tr id="WFMCP00002">
+        <td><a href="#WFMCP00002">WFMCP00002</a></td>
+        <td></td>
+        <td>org.jboss.as.server.deployment.DeploymentUnitProcessingException</td>
+        <td>Unable to resolve annotation index for deployment unit: %s</td>
+      </tr>
+      <tr id="WFMCP00003">
+        <td><a href="#WFMCP00003">WFMCP00003</a></td>
+        <td>INFO</td>
+        <td>void</td>
+        <td>Registered MCP endpoint '%s' for host '%s'</td>
+      </tr>
+      <tr id="WFMCP00004">
+        <td><a href="#WFMCP00004">WFMCP00004</a></td>
+        <td>INFO</td>
+        <td>void</td>
+        <td>Unregistered MCP endpoint '%s' for host '%s'</td>
+      </tr>
+      <tr id="WFMCP00005">
+        <td><a href="#WFMCP00005">WFMCP00005</a></td>
+        <td>WARN</td>
+        <td>void</td>
+        <td>Invalid HTTP Method: %s</td>
+      </tr>
+      <tr id="WFMCP00006">
+        <td><a href="#WFMCP00006">WFMCP00006</a></td>
+        <td>WARN</td>
+        <td>void</td>
+        <td>Invalid value for HTTP header: %s</td>
+      </tr>
+      <tr id="WFMCP00008">
+        <td><a href="#WFMCP00008">WFMCP00008</a></td>
+        <td>WARN</td>
+        <td>void</td>
+        <td>Managed executor service not available, using default executor service</td>
+      </tr>
+      <tr id="WFMCP00009">
+        <td><a href="#WFMCP00009">WFMCP00009</a></td>
+        <td>WARN</td>
+        <td>void</td>
+        <td>Invalid MCP-Protocol-Version header: expected '%s' but got '%s'</td>
+      </tr>
+      <tr id="WFMCP00010">
+        <td><a href="#WFMCP00010">WFMCP00010</a></td>
+        <td>ERROR</td>
+        <td>void</td>
+        <td>Failure sending message</td>
+      </tr>
+      <tr id="WFMCP00011">
+        <td><a href="#WFMCP00011">WFMCP00011</a></td>
+        <td>WARN</td>
+        <td>void</td>
+        <td>Failed to send event to client: %s</td>
+      </tr>
+      <tr id="WFMCP00012">
+        <td><a href="#WFMCP00012">WFMCP00012</a></td>
+        <td>WARN</td>
+        <td>void</td>
+        <td>Elicitation request %d timed out after %d ms</td>
+      </tr>
+      <tr id="WFMCP00013">
+        <td><a href="#WFMCP00013">WFMCP00013</a></td>
+        <td>WARN</td>
+        <td>void</td>
+        <td>Connection id is missing: %s</td>
+      </tr>
+      <tr id="WFMCP00014">
+        <td><a href="#WFMCP00014">WFMCP00014</a></td>
+        <td>ERROR</td>
+        <td>void</td>
+        <td>Error invoking tool %s</td>
+      </tr>
+      <tr id="WFMCP00015">
+        <td><a href="#WFMCP00015">WFMCP00015</a></td>
+        <td>ERROR</td>
+        <td>void</td>
+        <td>Error processing MCP request</td>
+      </tr>
+      <tr id="WFMCP00016">
+        <td><a href="#WFMCP00016">WFMCP00016</a></td>
+        <td>ERROR</td>
+        <td>void</td>
+        <td>Error invoking prompt %s</td>
+      </tr>
+      <tr id="WFMCP00017">
+        <td><a href="#WFMCP00017">WFMCP00017</a></td>
+        <td>ERROR</td>
+        <td>void</td>
+        <td>Error invoking resource %s</td>
+      </tr>
+      <tr id="WFMCP00018">
+        <td><a href="#WFMCP00018">WFMCP00018</a></td>
+        <td>ERROR</td>
+        <td>void</td>
+        <td>Error invoking resource template %s</td>
+      </tr>
+      <tr id="WFMCP00019">
+        <td><a href="#WFMCP00019">WFMCP00019</a></td>
+        <td>ERROR</td>
+        <td>void</td>
+        <td>Error invoking completion %s</td>
+      </tr>
+      <tr id="WFMCP00020">
+        <td><a href="#WFMCP00020">WFMCP00020</a></td>
+        <td>INFO</td>
+        <td>void</td>
+        <td>Closing stale MCP connection [%s] due to inactivity timeout</td>
+      </tr>
+      <tr id="WFMCP00021">
+        <td><a href="#WFMCP00021">WFMCP00021</a></td>
+        <td>ERROR</td>
+        <td>void</td>
+        <td>Failed to close MCP connection %s</td>
+      </tr>
+      <tr id="WFMCP00022">
+        <td><a href="#WFMCP00022">WFMCP00022</a></td>
+        <td>WARN</td>
+        <td>void</td>
+        <td>Failed to broadcast notification to connection %s</td>
+      </tr>
+      <tr id="WFMCP00023">
+        <td><a href="#WFMCP00023">WFMCP00023</a></td>
+        <td>WARN</td>
+        <td>void</td>
+        <td>Failed to send shutdown notification to connection %s</td>
+      </tr>
+      <tr id="WFMCP00024">
+        <td><a href="#WFMCP00024">WFMCP00024</a></td>
+        <td>WARN</td>
+        <td>void</td>
+        <td>Failed to serialize structuredContent for tool %s</td>
+      </tr>
+      <tr id="WFMCP00025">
+        <td><a href="#WFMCP00025">WFMCP00025</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>Missing required argument: %s</td>
+      </tr>
+      <tr id="WFMCP00026">
+        <td><a href="#WFMCP00026">WFMCP00026</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>Message params must be present</td>
+      </tr>
+      <tr id="WFMCP00027">
+        <td><a href="#WFMCP00027">WFMCP00027</a></td>
+        <td>WARN</td>
+        <td>void</td>
+        <td>Could not generate output schema for return type %s: %s</td>
+      </tr>
+      <tr id="WFMCP00028">
+        <td><a href="#WFMCP00028">WFMCP00028</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>Invalid tool name: %s</td>
+      </tr>
+      <tr id="WFMCP00029">
+        <td><a href="#WFMCP00029">WFMCP00029</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>Tool invocation failed</td>
+      </tr>
+      <tr id="WFMCP00030">
+        <td><a href="#WFMCP00030">WFMCP00030</a></td>
+        <td></td>
+        <td>java.lang.IllegalArgumentException</td>
+        <td>pageSize must not be negative: %d</td>
+      </tr>
+      <tr id="WFMCP00031">
+        <td><a href="#WFMCP00031">WFMCP00031</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>Invalid prompt name: %s</td>
+      </tr>
+      <tr id="WFMCP00032">
+        <td><a href="#WFMCP00032">WFMCP00032</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>Invalid resource name: %s</td>
+      </tr>
+      <tr id="WFMCP00033">
+        <td><a href="#WFMCP00033">WFMCP00033</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>Resource URI not defined</td>
+      </tr>
+      <tr id="WFMCP00034">
+        <td><a href="#WFMCP00034">WFMCP00034</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>No resource template matches URI: %s</td>
+      </tr>
+      <tr id="WFMCP00035">
+        <td><a href="#WFMCP00035">WFMCP00035</a></td>
+        <td>ERROR</td>
+        <td>void</td>
+        <td>Skipping tool '%s' from listing (schema generation failed): %s</td>
+      </tr>
+      <tr id="WFMCP00036">
+        <td><a href="#WFMCP00036">WFMCP00036</a></td>
+        <td>WARN</td>
+        <td>void</td>
+        <td>Schema generator class '%s' does not implement ToolSchemaGenerator</td>
+      </tr>
+      <tr id="WFMCP00037">
+        <td><a href="#WFMCP00037">WFMCP00037</a></td>
+        <td>WARN</td>
+        <td>void</td>
+        <td>Failed to resolve schema generator '%s'</td>
+      </tr>
+      <tr id="WFMCP00038">
+        <td><a href="#WFMCP00038">WFMCP00038</a></td>
+        <td></td>
+        <td>java.lang.IllegalStateException</td>
+        <td>Invalid elicitation response (no %s): %s</td>
+      </tr>
+      <tr id="WFMCP00039">
+        <td><a href="#WFMCP00039">WFMCP00039</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>Invalid endpoint path '%s' for parameter '%s': only alphanumeric characters (a-z, A-Z, 0-9), hyphens (-), and underscores (_) are allowed</td>
+      </tr>
+      <tr id="WFMCP00040">
+        <td><a href="#WFMCP00040">WFMCP00040</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>Connection was already shut down</td>
+      </tr>
+      <tr id="WFMCP00041">
+        <td><a href="#WFMCP00041">WFMCP00041</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>Unable to obtain the connection to be closed: %s</td>
+      </tr>
+      <tr id="WFMCP00042">
+        <td><a href="#WFMCP00042">WFMCP00042</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>Unsupported method: %s</td>
+      </tr>
+      <tr id="WFMCP00043">
+        <td><a href="#WFMCP00043">WFMCP00043</a></td>
+        <td>WARN</td>
+        <td>void</td>
+        <td>OpenTelemetry MCP listener initialization failed; tracing and metrics are disabled</td>
+      </tr>
+      <tr id="WFMCP00044">
+        <td><a href="#WFMCP00044">WFMCP00044</a></td>
+        <td>WARN</td>
+        <td>void</td>
+        <td>Unhandled content block type: %s</td>
+      </tr>
+      <tr id="WFMCP00045">
+        <td><a href="#WFMCP00045">WFMCP00045</a></td>
+        <td>WARN</td>
+        <td>void</td>
+        <td>Origin header '%s' does not match host '%s'</td>
+      </tr>
+      <tr id="WFMCP00046">
+        <td><a href="#WFMCP00046">WFMCP00046</a></td>
+        <td>WARN</td>
+        <td>void</td>
+        <td>JSON-RPC batch requests are not supported on Streamable HTTP</td>
+      </tr>
+      <tr id="WFMCP00047">
+        <td><a href="#WFMCP00047">WFMCP00047</a></td>
+        <td>WARN</td>
+        <td>void</td>
+        <td>%s header '%s' does not match JSON-RPC %s '%s'</td>
+      </tr>
+      <tr id="WFMCP00048">
+        <td><a href="#WFMCP00048">WFMCP00048</a></td>
+        <td>WARN</td>
+        <td>void</td>
+        <td>Unknown session: %s</td>
+      </tr>
+      <tr id="WFMCP00049">
+        <td><a href="#WFMCP00049">WFMCP00049</a></td>
+        <td></td>
+        <td>java.lang.IllegalArgumentException</td>
+        <td>The 'request-state-secret' credential store reference must contain a secret key</td>
+      </tr>
+      <tr id="WFMCP00051">
+        <td><a href="#WFMCP00051">WFMCP00051</a></td>
+        <td></td>
+        <td>org.wildfly.extension.mcp.api.RequestMetadata$MCPMetadataValidationException</td>
+        <td>Missing required field '%s' in _meta</td>
+      </tr>
+      <tr id="WFMCP00053">
+        <td><a href="#WFMCP00053">WFMCP00053</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>Invalid requestState encoding</td>
+      </tr>
+      <tr id="WFMCP00054">
+        <td><a href="#WFMCP00054">WFMCP00054</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>Invalid requestState format</td>
+      </tr>
+      <tr id="WFMCP00055">
+        <td><a href="#WFMCP00055">WFMCP00055</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>requestState signature verification failed</td>
+      </tr>
+      <tr id="WFMCP00056">
+        <td><a href="#WFMCP00056">WFMCP00056</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>Invalid requestState payload</td>
+      </tr>
+      <tr id="WFMCP00057">
+        <td><a href="#WFMCP00057">WFMCP00057</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>requestState has expired</td>
+      </tr>
+      <tr id="WFMCP00058">
+        <td><a href="#WFMCP00058">WFMCP00058</a></td>
+        <td></td>
+        <td>java.lang.IllegalArgumentException</td>
+        <td>Secret must be at least 16 bytes</td>
+      </tr>
+      <tr id="WFMCP00059">
+        <td><a href="#WFMCP00059">WFMCP00059</a></td>
+        <td></td>
+        <td>java.lang.IllegalArgumentException</td>
+        <td>Total must be positive</td>
+      </tr>
+      <tr id="WFMCP00060">
+        <td><a href="#WFMCP00060">WFMCP00060</a></td>
+        <td></td>
+        <td>java.lang.IllegalArgumentException</td>
+        <td>Amount must be positive</td>
+      </tr>
+      <tr id="WFMCP00061">
+        <td><a href="#WFMCP00061">WFMCP00061</a></td>
+        <td></td>
+        <td>java.lang.IllegalArgumentException</td>
+        <td>Progress %s exceeds total %s</td>
+      </tr>
+      <tr id="WFMCP00062">
+        <td><a href="#WFMCP00062">WFMCP00062</a></td>
+        <td></td>
+        <td>java.lang.IllegalArgumentException</td>
+        <td>Invalid Base64 padding: length %d is not a multiple of 4</td>
+      </tr>
+      <tr id="WFMCP00063">
+        <td><a href="#WFMCP00063">WFMCP00063</a></td>
+        <td></td>
+        <td>java.lang.IllegalStateException</td>
+        <td>Token is not an integer</td>
+      </tr>
+      <tr id="WFMCP00064">
+        <td><a href="#WFMCP00064">WFMCP00064</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>Internal error</td>
+      </tr>
+      <tr id="WFMCP00065">
+        <td><a href="#WFMCP00065">WFMCP00065</a></td>
+        <td>WARN</td>
+        <td>void</td>
+        <td>Unsigned requestState rejected — configure the 'request-state-secret' credential store reference to enable HMAC verification</td>
+      </tr>
+      <tr id="WFMCP00066">
+        <td><a href="#WFMCP00066">WFMCP00066</a></td>
+        <td>WARN</td>
+        <td>void</td>
+        <td>Accepting unsigned requestState because the 'allow-unsigned-request-state' subsystem attribute is true — configure the 'request-state-secret' credential store reference to enable HMAC verification</td>
+      </tr>
+      <tr id="WFMCP00067">
+        <td><a href="#WFMCP00067">WFMCP00067</a></td>
+        <td></td>
+        <td>java.lang.RuntimeException</td>
+        <td>Failed to send synchronous notification</td>
+      </tr>
+      <tr id="WFMCP00068">
+        <td><a href="#WFMCP00068">WFMCP00068</a></td>
+        <td>WARN</td>
+        <td>void</td>
+        <td>Managed scheduled executor service not available, using default scheduled executor service</td>
+      </tr>
+      <tr id="WFMCP00069">
+        <td><a href="#WFMCP00069">WFMCP00069</a></td>
+        <td></td>
+        <td>java.lang.IllegalStateException</td>
+        <td>HMAC computation failed</td>
+      </tr>
+      <tr id="WFMCP00070">
+        <td><a href="#WFMCP00070">WFMCP00070</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>Missing required header argument: %s</td>
+      </tr>
+      <tr id="WFMCP00071">
+        <td><a href="#WFMCP00071">WFMCP00071</a></td>
+        <td></td>
+        <td>java.lang.IllegalArgumentException</td>
+        <td>Unsigned requestState rejected — configure a 'request-state-secret' credential store reference or set the 'allow-unsigned-request-state' subsystem attribute to true to accept unsigned tokens</td>
+      </tr>
+      <tr id="WFMCP00072">
+        <td><a href="#WFMCP00072">WFMCP00072</a></td>
+        <td></td>
+        <td>java.lang.IllegalStateException</td>
+        <td>The credential referenced by 'request-state-secret' does not contain a secret key; generate one with the credential store's generate-secret-key operation or elytron-tool</td>
+      </tr>
+      <tr id="WFMCP00073">
+        <td><a href="#WFMCP00073">WFMCP00073</a></td>
+        <td></td>
+        <td>java.lang.IllegalStateException</td>
+        <td>The secret key referenced by 'request-state-secret' (alias '%s') must have an encoded form of at least %d bytes</td>
+      </tr>
+    </tbody>
+  </table>
+  <h2 id="WFMCPAPI">WFMCPAPI&nbsp;<a href="#WFMCPAPI" class="anchor-link">§</a></h2>
+
+  <table>
+    <thead>
+    <tr>
+      <th>Code</th>
+      <th>Level</th>
+      <th>Return Type</th>
+      <th>Message</th>
+    </tr>
+    </thead>
+    <tbody>
+      <tr id="WFMCPAPI00001">
+        <td><a href="#WFMCPAPI00001">WFMCPAPI00001</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>Parameter %s must not be null</td>
+      </tr>
+      <tr id="WFMCPAPI00002">
+        <td><a href="#WFMCPAPI00002">WFMCPAPI00002</a></td>
+        <td></td>
+        <td>java.lang.IllegalArgumentException</td>
+        <td>Parameter %s must be positive</td>
+      </tr>
+      <tr id="WFMCPAPI00003">
+        <td><a href="#WFMCPAPI00003">WFMCPAPI00003</a></td>
+        <td></td>
+        <td>java.lang.IllegalArgumentException</td>
+        <td>Parameter %s must not be empty</td>
+      </tr>
+      <tr id="WFMCPAPI00004">
+        <td><a href="#WFMCPAPI00004">WFMCPAPI00004</a></td>
+        <td></td>
+        <td>java.lang.IllegalArgumentException</td>
+        <td>Parameter %s must have the same size as parameter %s</td>
+      </tr>
+      <tr id="WFMCPAPI00005">
+        <td><a href="#WFMCPAPI00005">WFMCPAPI00005</a></td>
+        <td></td>
+        <td>java.lang.IllegalArgumentException</td>
+        <td>Parameter 'max' (%s) can not be less than 'min' (%s).</td>
+      </tr>
+      <tr id="WFMCPAPI00006">
+        <td><a href="#WFMCPAPI00006">WFMCPAPI00006</a></td>
+        <td></td>
+        <td>java.lang.String</td>
+        <td>Client missing required capability: %s.</td>
+      </tr>
+      <tr id="WFMCPAPI00007">
+        <td><a href="#WFMCPAPI00007">WFMCPAPI00007</a></td>
+        <td></td>
+        <td>java.lang.IllegalStateException</td>
+        <td>At least one property must be added to the elicitation form</td>
+      </tr>
+      <tr id="WFMCPAPI00008">
+        <td><a href="#WFMCPAPI00008">WFMCPAPI00008</a></td>
+        <td></td>
+        <td>java.lang.IllegalStateException</td>
+        <td>InputRequiredResult must have at least one inputRequest</td>
+      </tr>
+    </tbody>
+  </table>
+  <h2 id="WFMCPINJC">WFMCPINJC&nbsp;<a href="#WFMCPINJC" class="anchor-link">§</a></h2>
+
+  <table>
+    <thead>
+    <tr>
+      <th>Code</th>
+      <th>Level</th>
+      <th>Return Type</th>
+      <th>Message</th>
+    </tr>
+    </thead>
+    <tbody>
+      <tr id="WFMCPINJC00001">
+        <td><a href="#WFMCPINJC00001">WFMCPINJC00001</a></td>
+        <td>ERROR</td>
+        <td>void</td>
+        <td>Unexpected error</td>
+      </tr>
+      <tr id="WFMCPINJC00002">
+        <td><a href="#WFMCPINJC00002">WFMCPINJC00002</a></td>
+        <td>WARN</td>
+        <td>void</td>
+        <td>Vetoing user-defined %s bean %s as this bean is provided by the MCP subsystem and must not be overridden by deployments</td>
+      </tr>
+      <tr id="WFMCPINJC00003">
+        <td><a href="#WFMCPINJC00003">WFMCPINJC00003</a></td>
+        <td></td>
+        <td>java.lang.IllegalStateException</td>
+        <td>ElicitationSender is not available outside of an MCP invocation context</td>
+      </tr>
+      <tr id="WFMCPINJC00004">
+        <td><a href="#WFMCPINJC00004">WFMCPINJC00004</a></td>
+        <td></td>
+        <td>java.lang.IllegalStateException</td>
+        <td>Deployment must not produce %s bean — it is provided by the MCP subsystem</td>
+      </tr>
+      <tr id="WFMCPINJC00005">
+        <td><a href="#WFMCPINJC00005">WFMCPINJC00005</a></td>
+        <td></td>
+        <td>java.lang.IllegalStateException</td>
+        <td>Progress is not available outside of an MCP invocation context</td>
+      </tr>
+      <tr id="WFMCPINJC00006">
+        <td><a href="#WFMCPINJC00006">WFMCPINJC00006</a></td>
+        <td></td>
+        <td>java.lang.IllegalStateException</td>
+        <td>ResourceNotifier is not available outside of an MCP invocation context</td>
+      </tr>
+      <tr id="WFMCPINJC00007">
+        <td><a href="#WFMCPINJC00007">WFMCPINJC00007</a></td>
+        <td></td>
+        <td>java.lang.IllegalArgumentException</td>
+        <td>Tool name [%s] does not match the required pattern: %s</td>
+      </tr>
+    </tbody>
+  </table>
+  <h2 id="WFWASM">WFWASM&nbsp;<a href="#WFWASM" class="anchor-link">§</a></h2>
+
+  <table>
+    <thead>
+    <tr>
+      <th>Code</th>
+      <th>Level</th>
+      <th>Return Type</th>
+      <th>Message</th>
+    </tr>
+    </thead>
+    <tbody>
+      <tr id="WFWASM00001">
+        <td><a href="#WFWASM00001">WFWASM00001</a></td>
+        <td>WARN</td>
+        <td>void</td>
+        <td>The deployment does not have Jakarta Dependency Injection enabled.</td>
+      </tr>
+      <tr id="WFWASM00002">
+        <td><a href="#WFWASM00002">WFWASM00002</a></td>
+        <td></td>
+        <td>org.jboss.as.server.deployment.DeploymentUnitProcessingException</td>
+        <td>Unable to resolve annotation index for deployment unit: %s</td>
+      </tr>
+      <tr id="WFWASM00003">
+        <td><a href="#WFWASM00003">WFWASM00003</a></td>
+        <td>ERROR</td>
+        <td>void</td>
+        <td>Couldn't resolve the MCP tool qualifier: registering the WASM service extension without MCP integration</td>
+      </tr>
+      <tr id="WFWASM00004">
+        <td><a href="#WFWASM00004">WFWASM00004</a></td>
+        <td>ERROR</td>
+        <td>void</td>
+        <td>Couldn't register the deployment resources for the WASM tool configurations</td>
+      </tr>
+    </tbody>
+  </table>
+  <h2 id="WFWASMINJC">WFWASMINJC&nbsp;<a href="#WFWASMINJC" class="anchor-link">§</a></h2>
+
+  <table>
+    <thead>
+    <tr>
+      <th>Code</th>
+      <th>Level</th>
+      <th>Return Type</th>
+      <th>Message</th>
+    </tr>
+    </thead>
+    <tbody>
+      <tr id="WFWASMINJC00001">
+        <td><a href="#WFWASMINJC00001">WFWASMINJC00001</a></td>
+        <td>DEBUG</td>
+        <td>void</td>
+        <td>The bean name %s should be discoverable by CDI as a WASM Tool</td>
+      </tr>
+      <tr id="WFWASMINJC00002">
+        <td><a href="#WFWASMINJC00002">WFWASMINJC00002</a></td>
+        <td>DEBUG</td>
+        <td>void</td>
+        <td>afterBeanDiscovery create synthetic:  %s  %s);</td>
+      </tr>
+      <tr id="WFWASMINJC00003">
+        <td><a href="#WFWASMINJC00003">WFWASMINJC00003</a></td>
+        <td>WARN</td>
+        <td>void</td>
+        <td>processAnnotatedType reject %s which is not an interface</td>
+      </tr>
+    </tbody>
+  </table>
+<footer>
+  <hr />
+</footer></div>
+</body>
+</html>
